@@ -1,0 +1,14 @@
+name: Hello World
+on: workflow_dispatch
+jobs:
+  amazon:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hello Amazon
+        run: echo "Welcome to GHA"
+
+ 
+
+   
+
+      
