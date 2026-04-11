@@ -2,13 +2,13 @@ name: Hello World
 on: 
   push:
     branches:
-      -main
-      -develop
-      '-release/**'
+      - main
+      - develop
+      - 'release/**'
   pull_request:
     branches:
-      -main
-      -feature/pr_demo
+      - main
+      - feature/pr_demo
 jobs:
   build:
     runs-on: ubuntu-latest
