@@ -8,7 +8,7 @@ on:
   pull_request:
     branches:
       -main
-      -develop
+      -feature/pr_demo
 jobs:
   build:
     runs-on: ubuntu-latest
